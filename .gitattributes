@@ -1,0 +1,2 @@
+# Use LF everywhere. Windows line endings can break patches and scripts run in Linux containers.
+* text=auto eol=lf
