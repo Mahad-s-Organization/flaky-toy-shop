@@ -14,6 +14,6 @@ def test_large_orders_ship_free():
     assert shipping_fee(80) == 0
 
 
-def test_price_in_euros():
-    SETTINGS["currency"] = "EUR"
+def test_price_in_euros(monkeypatch):
+    monkeypatch.setitem(SETTINGS, "currency", "EUR")
     assert format_price(5) == "5.00 EUR"
